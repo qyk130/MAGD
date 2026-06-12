@@ -1,0 +1,31 @@
+# Claude Code local history & instructions (not for the public repo)
+.claudeprism/
+.prism/
+.claude/
+CLAUDE.md
+
+# Large reference PDFs (e.g. thesis)
+doc/*.pdf
+
+# Data & generated artifacts (regenerable, large)
+data/
+results/
+results_monitor/
+plots/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+*.swp
+.vscode/
+.idea/
